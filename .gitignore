@@ -1,0 +1,4 @@
+bin/
+dist/
+*.sqlite*
+.claude/settings.local.json
