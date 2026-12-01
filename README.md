@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="Snake logo" width="160" height="160">
+</p>
+
 # Snake
 
 Snake is a local-first secret manager with:
